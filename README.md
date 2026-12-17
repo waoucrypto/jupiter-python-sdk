@@ -7,7 +7,7 @@
 
 <p align="center">
     <img src="https://img.shields.io/github/stars/0xtaodev/jupiter-python-sdk">
-    <img src="https://img.shields.io/github/forks/0xtaodev/jupiter-python-sdk">
+    <img src="https://img.shields.io/github/forks/0xtaodev/jupiter-python-sdk"> 
     <br>
     <img src="https://img.shields.io/github/issues/0xtaodev/jupiter-python-sdk">
     <img src="https://img.shields.io/github/issues-closed/0xtaodev/jupiter-python-sdk">
