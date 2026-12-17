@@ -7,7 +7,7 @@
 
 <p align="center">
     <img src="https://img.shields.io/github/stars/0xtaodev/jupiter-python-sdk">
-    <img src="https://img.shields.io/github/forks/0xtaodev/jupiter-python-sdk">
+    <img src="https://img.shields.io/github/forks/0xtaodev/jupiter-python-sdk"> 
     <br>
     <img src="https://img.shields.io/github/issues/0xtaodev/jupiter-python-sdk">
     <img src="https://img.shields.io/github/issues-closed/0xtaodev/jupiter-python-sdk">
@@ -43,7 +43,7 @@ Otherwise, this is required, for instance, to open a DCA account or to close one
 
 If you encounter ```ImportError: cannot import name 'sync_native' from 'spl.token.instructions``` error when trying to import Jupiter, Jupiter_DCA from jupiter_python_sdk.jupiter, follow these steps:
 1. Go to https://github.com/michaelhly/solana-py/tree/master/src/spl/token and download ```instructions.py```
-2. In your packages folder, replace ```spl/token/instructions.py``` with the one you just downloaded.
+2. In your packages folder, replace ```spl/token/instructions.py``` with the one you just downloaded. 
 
 ### Here is a code snippet on how to use the SDK
 ```py
